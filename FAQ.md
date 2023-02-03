@@ -1,15 +1,5 @@
 # TimeCase FAQ
 
-## I want to avoid the “Welcome” page and send users directly to the login page.
-set default route to be the login page, search _app_config.php and replace this:
-```
-'GET:' => array('route' => 'Default.Home'),
-```
-with this:
-```
-'GET:' => array('route' => 'User.LoginForm'),
-```
-
 ## Is it possible to display the report for entire month instead of one day?
 yes, change inside templates/ReportsListView.tpl.php this line:
 ```
